@@ -9,4 +9,6 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
       - run: npm ci
+      # Ubuntu blocks the sandbox Chrome needs. Allowing it here is better than switching the sandbox off in the tool.
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - run: npm test
