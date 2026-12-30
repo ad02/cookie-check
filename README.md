@@ -45,12 +45,13 @@ It ends with code 1 when a website tracks without a yes, so you can also run it 
 
 ## What went wrong
 
-I tried it on 21 well-known websites. Five refused automatic visitors.
+I tried it on 21 well-known websites. Five refused automatic visitors. On the other 16, it was wrong about four at first:
 
 - **It called two websites clean that were asking a question.** It didn't know the Dutch "Weiger" or "Consent and continue". I found out by comparing the verdicts with pictures. Now a cookie box with unknown buttons is reported as unclear.
+- **It missed a Reject button** that said "No, thank you".
 - **It accused one website wrongly.** The button said "Refuse and subscribe" in Italian. That isn't a free no, so the tool now leaves it alone.
 
-Both are tests now. After the fixes I checked those websites again, and the verdicts matched the pictures.
+All of these are tests now. After the fixes I checked those four again, and the verdicts matched the pictures.
 
 ## Tests
 
